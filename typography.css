@@ -1,0 +1,21 @@
+
+
+
+#conteudo .gcp-part :is(h1,h2,h3,h4,h5,h6) :is(span,b,strong,em,i) {
+  font-family:var(--site-heading)!important;
+  font-synthesis:none;
+}
+
+#conteudo .gcp-part :is(h1,h2,h3,h4,h5,h6) {
+  font-family:var(--site-heading)!important;
+  font-synthesis:none;
+}
+
+#conteudo #gcp-s12 .academy-card h2 {
+  font-weight:600!important;
+  letter-spacing:-.015em!important;
+}
+#conteudo #gcp-s12 .adoption-info h3 {
+  font-weight:500!important;
+  letter-spacing:-.008em!important;
+}

@@ -1,0 +1,120 @@
+
+:root{--v4-section-space:clamp(46px,4.2vw,70px)}
+
+@media (min-width:821px){
+  #conteudo .gcp-part h1,
+  #conteudo .gcp-part .intro h1,
+  #conteudo .gcp-part .section-intro h1{
+    font-family:var(--site-heading)!important;
+    font-size:clamp(42px,3.45vw,59px)!important;
+    font-weight:600!important;
+    line-height:1.11!important;
+    letter-spacing:-.024em!important;
+    text-wrap:balance;
+  }
+  #conteudo #gcp-s01 h1{
+    font-size:clamp(48px,4vw,69px)!important;
+    font-weight:600!important;
+    line-height:1.085!important;
+  }
+  #conteudo .gcp-part :is(.flow-heading h2,.card-title,.panel-title h2,.engine-copy h2,.stage-info h2,.section-heading h2,.caption-main h2,.closing-inner h2){font-weight:600!important;letter-spacing:-.018em!important}
+  #conteudo .gcp-part :is(.pillar-card h2,.flow-card h3,.pain-card h2,.factor-name,.explanation h3,.nav-title){font-weight:600!important;letter-spacing:-.01em!important}
+  #conteudo #gcp-s02 .flow-heading h2{font-size:clamp(40px,3.3vw,57px)!important;line-height:1.13!important}
+
+  #conteudo>.gcp-part>section,
+  #conteudo>.gcp-part>.gcp-local-main>section{
+    min-height:0!important;
+    padding-top:var(--v4-section-space)!important;
+    padding-bottom:var(--v4-section-space)!important;
+  }
+  #conteudo #gcp-s01>.gcp-local-main>.hero{min-height:calc(100svh - 75px)!important;padding-top:0!important;padding-bottom:0!important}
+  #gcp-s01 .hero-inner{min-height:calc(100svh - 75px);}
+  #gcp-s01 .hero-copy{transform:translateY(-37px)!important;width:51%;max-width:660px}
+  #gcp-s01 .hero-copy .eyebrow{margin-bottom:23px}
+
+  #gcp-s01 .hero-art{right:-124px!important;transform:translateY(-48%) scale(.86)!important;transform-origin:right center!important}
+  #gcp-s02 .problem-section{padding-top:57px!important}
+  #gcp-s02 .flow-section{padding-top:57px!important}
+  #gcp-s02>.gcp-local-main>.closing-section{min-height:0!important;padding:32px 0 40px!important}
+  #gcp-s03 .journey{padding-top:55px!important;padding-bottom:53px!important}
+  #gcp-s04 .section-intro{max-width:100%!important}
+  #gcp-s04 .section-intro h1{font-size:clamp(42px,3.35vw,56px)!important;max-width:1240px!important}
+  #gcp-s04 .roi-bridge{overflow:visible}
+  #gcp-s04 .roi-emblem{width:191px!important;height:175px!important;top:-19px!important}
+  #gcp-s04 .roi-word{font-size:32px!important;letter-spacing:-.03em!important}
+  #gcp-s04 .roi-sub{font-size:10px!important;line-height:1.17!important;letter-spacing:0!important;max-width:110px}
+  #gcp-s04 .closing-banner{display:flex!important;justify-content:center!important;gap:0!important;padding-inline:28px!important}
+  #gcp-s04 .closing-banner p{text-align:center!important}
+  #gcp-s05 .intro h1{font-weight:600!important}
+  #gcp-s05 .engine-copy h2{font-size:clamp(25px,2.4vw,39px)!important}
+  #gcp-s07 .gcp-section{padding-top:50px!important;padding-bottom:50px!important}
+  #gcp-s08 .video-section{min-height:0!important;padding-top:52px!important;padding-bottom:46px!important}
+  #gcp-s09 .section{min-height:0!important;padding-top:54px!important;padding-bottom:57px!important}
+  #gcp-s10 .section,#gcp-s11 .section-authority,#gcp-s12 .academy-section,#gcp-s13 .testimonials-section,#gcp-s14 .faq-section,#gcp-s15 .conversion{min-height:0!important}
+}
+
+#gcp-s02 .core{isolation:isolate}
+#gcp-s02 .core::after{content:"";position:absolute;inset:6%;z-index:-1;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(46,191,255,.42) 0%,rgba(66,89,255,.23) 41%,rgba(124,54,255,.12) 62%,transparent 78%);filter:blur(17px);animation:gcp-v4-core-halo 5.2s ease-in-out infinite}
+@keyframes gcp-v4-core-halo{0%,100%{opacity:.32;transform:scale(.90)}50%{opacity:.88;transform:scale(1.18)}}
+
+#gcp-s04 .closing-banner .banner-symbol,#gcp-s04 .closing-banner .banner-divider{display:none!important}
+
+#gcp-s03 #openScreenshot{display:none!important}
+
+#gcp-s07 .caption-reference{display:none!important}
+
+#gcp-s08 .video-cta{display:none!important}
+
+#gcp-s10 .visual-wrap{filter:drop-shadow(0 20px 29px rgba(10,62,190,.16))!important}
+#gcp-s10 .visual-wrap::before{opacity:.2!important}
+#gcp-s10 .visual{object-fit:contain}
+#gcp-s11 .founder-portrait{object-fit:contain!important;object-position:left bottom!important;filter:drop-shadow(0 3px 28px rgba(27,87,181,.16))!important}
+
+#gcp-s13 .quote-mark{
+  display:block!important;
+  overflow:visible!important;
+  height:65px!important;
+  min-height:65px!important;
+  padding:2px 6px 0!important;
+  font-family:Georgia,'Times New Roman',serif!important;
+  font-size:69px!important;
+  line-height:1.12!important;
+  letter-spacing:0!important;
+  transform:none!important;
+}
+#gcp-s13 .testimonial-card--featured .quote-mark{
+  background:linear-gradient(130deg,#18d2ff,#a24eff)!important;
+  background-clip:text!important;
+  -webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+}
+@media (min-width:821px) and (max-width:1220px){
+  #gcp-s01 .hero-art{right:-108px!important;transform:translateY(-45%) scale(.79)!important}
+  #gcp-s01 .hero-copy{transform:translateY(-20px)!important}
+}
+@media (prefers-reduced-motion:reduce){#gcp-s02 .core::after{animation:none;opacity:.45}}
+
+#conteudo>.gcp-part{min-height:0!important;}
+@media (min-width:821px){
+  #gcp-s01 .hero-copy{transform:translateY(-62px)!important}
+
+  #gcp-s10 .card{padding:clamp(26px,2.25vw,37px)!important}
+  #gcp-s10 .card-title{
+    font-size:clamp(29px,2.12vw,36px)!important;
+    font-weight:600!important;line-height:1.15!important;
+    letter-spacing:-.019em!important;
+  }
+  #gcp-s10 .quote-text{font-size:clamp(15px,1.12vw,18px)!important;line-height:1.58!important}
+  #gcp-s10 .summary{font-size:clamp(15px,1.08vw,17px)!important;line-height:1.57!important}
+  #gcp-s10 .author-row{gap:15px!important}
+  #gcp-s10 .desc{font-size:clamp(15px,1.12vw,18px)!important}
+}
+@media(max-width:820px){
+  #conteudo #gcp-s08{min-height:0!important}
+  #conteudo #gcp-s09{min-height:0!important}
+  #gcp-s10 .card-title{font-size:clamp(25px,6.6vw,32px)!important;line-height:1.19!important;font-weight:600!important}
+  #gcp-s10 .quote-text{font-size:15px!important;line-height:1.56!important}
+}
+
+#gcp-s10 .card-title{max-width:100%!important;text-wrap:balance}
+#gcp-s10 .summary{max-width:100%!important}
